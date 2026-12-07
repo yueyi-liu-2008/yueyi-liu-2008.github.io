@@ -2,8 +2,8 @@
 
 Minimal, zero-build personal academic homepage and Markdown blog inspired by [hzmsailor.github.io](https://hzmsailor.github.io), built with plain HTML5, CSS3, and vanilla JavaScript.
 
-- **Repository**: `https://github.com/yueyi-liu-2008/CV`
-- **GitHub Pages URL** (after enabling Pages): `https://yueyi-liu-2008.github.io/CV/`
+- **Repository**: `https://github.com/yueyi-liu-2008/yueyi-liu-2008.github.io`
+- **GitHub Pages URL**: `https://yueyi-liu-2008.github.io/`
 
 ---
 
@@ -31,12 +31,10 @@ Minimal, zero-build personal academic homepage and Markdown blog inspired by [hz
 
 ## Enable GitHub Pages (部署步骤)
 
-1. Open **Settings → Pages** in the repository: `https://github.com/yueyi-liu-2008/CV/settings/pages`
+1. Open **Settings → Pages** in the repository: `https://github.com/yueyi-liu-2008/yueyi-liu-2008.github.io/settings/pages`
 2. Under **Build and deployment → Source**, choose **Deploy from a branch**.
 3. Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
-4. Wait ~1 minute and visit `https://yueyi-liu-2008.github.io/CV/`.
-
-> Tip: If you later rename this repository to `yueyi-liu-2008.github.io`, all relative links will automatically work at `https://yueyi-liu-2008.github.io/` with zero code changes.
+4. Wait ~1 minute and visit `https://yueyi-liu-2008.github.io/`.
 
 ---
 

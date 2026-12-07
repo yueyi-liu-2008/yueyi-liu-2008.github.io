@@ -328,7 +328,7 @@
         if (canonicalEl) {
           canonicalEl.setAttribute(
             'href',
-            'https://yueyi-liu-2008.github.io/CV/blog/post.html?slug=' + encodeURIComponent(post.slug)
+            'https://yueyi-liu-2008.github.io/blog/post.html?slug=' + encodeURIComponent(post.slug)
           );
         }
         var descEl = document.getElementById('meta-description');
