@@ -322,8 +322,19 @@
         }
 
         var post = sorted[index];
-        document.title = post.title + ' — Yueyi Liu';
+        document.title = post.title + ' — Yueyi Liu (刘跃一)';
         titleEl.textContent = post.title;
+        var canonicalEl = document.getElementById('canonical-link');
+        if (canonicalEl) {
+          canonicalEl.setAttribute(
+            'href',
+            'https://yueyi-liu-2008.github.io/CV/blog/post.html?slug=' + encodeURIComponent(post.slug)
+          );
+        }
+        var descEl = document.getElementById('meta-description');
+        if (descEl && post.summary) {
+          descEl.setAttribute('content', post.summary);
+        }
 
         metaEl.innerHTML = '';
         var datePill = document.createElement('span');
